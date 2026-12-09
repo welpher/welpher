@@ -5,9 +5,9 @@
 
 # 👋 Hi there
 
-I'm welpher, an architect and programmer. I build software that runs on your own hardware and stays yours — no accounts, no cloud, no telemetry.
+I'm welpher. By day I build AI tooling — agent runtimes that live inside IDE plugins, the desktop workbench they run in, and the routing layer underneath. On my own time I build software you can run yourself.
 
-Most of my days go into AI tooling — agents, retrieval, coding assistants wired into IDEs. The hard part is never the model: it's where the data actually lives, what happens when a service goes down, and whether the system still makes sense three years later.
+Either way the hard part is the same: where the data actually lives, what happens when the service goes down, and whether this still makes sense three years later.
 
 ## 🚀 What I'm building
 
