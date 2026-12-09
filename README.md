@@ -3,10 +3,6 @@
   <img alt="Hi, I'm welpher — architect and programmer building self-hosted software" src="./header-light.svg">
 </picture>
 
-[![GitHub followers](https://img.shields.io/github/followers/welpher?logo=github&style=for-the-badge&color=7c5cff)](https://github.com/welpher)
-&nbsp;
-[![GitHub Stars](https://img.shields.io/github/stars/welpher?logo=github&style=for-the-badge&color=c9a227)](https://github.com/welpher?tab=repositories)
-
 # 👋 Hi there
 
 I'm welpher, an architect and programmer. I build software that runs on your own hardware and stays yours — no accounts, no cloud, no telemetry.
