@@ -1,20 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-  <img alt="Hi, I'm welpher — architect and programmer building self-hosted software" src="./header-light.svg">
+  <img alt="Hi, I'm welpher. Full-stack AI engineer working on the agent loop." src="./header-light.svg">
 </picture>
 
-# 👋 Hi there
+I'm a full-stack AI engineer. I build the agent loop, the IDE and desktop surface it runs in, and the router underneath. I also do the performance work behind it — cold start, bundle size, render jank.
 
-I'm welpher. By day I build AI tooling — agent runtimes that live inside IDE plugins, the desktop workbench they run in, and the routing layer underneath. On my own time I build software you can run yourself.
-
-Either way the hard part is the same: where the data actually lives, what happens when the service goes down, and whether this still makes sense three years later.
+The depth is in context and tools: what the model sees each turn, how long sessions get compacted without breaking the prompt cache, how subagents keep the main context clean, how the agent recovers when a tool fails, and what happens when a provider goes down.
 
 ## 🚀 What I'm building
 
 | Project | What it does |
 | :--- | :--- |
-| 📷 **[lumemor](https://github.com/welpher/lumemor)** | Self-hosted photo & video library for families. Single container, local AI, and the geo data baked into the image — it runs fully offline. <sub>`Go`</sub> |
-| 🛰️ **[lantransport](https://github.com/welpher/lantransport)** | Share files across your local network. A 4 MB tray app for macOS, Windows and Linux, installable from Homebrew, Scoop, winget or AUR. <sub>`Rust`</sub> |
+| **[lumemor](https://github.com/welpher/lumemor)** | Self-hosted photo & video library for families. Single container, local AI, and the geo data baked into the image — it runs fully offline. <sub>`Go`</sub> |
+| **[lantransport](https://github.com/welpher/lantransport)** | Share files across your local network. A 4 MB tray app for macOS, Windows and Linux, installable from Homebrew, Scoop, winget or AUR. <sub>`Rust`</sub> |
 
 ```console
 $ brew install --cask welpher/tap/lantransport
