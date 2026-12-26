@@ -18,6 +18,10 @@ The depth is in context and tools: what the model sees each turn, how long sessi
 $ brew install --cask welpher/tap/lantransport
 ```
 
+## 🔧 Contributions
+
+Also contributing to the tools I use — [orca](https://github.com/stablyai/orca) (IDE and desktop), [orca-llm-router](https://github.com/addisflava/orca-llm-router) (routing), [openGym](https://github.com/DuarteSantos8/openGym) (agent loop). [See all PRs →](https://github.com/pulls?q=is%3Apr+author%3Awelpher+-user%3Awelpher)
+
 ## 🧰 Toolbox
 
 [![Toolbox](https://skillicons.dev/icons?i=go,rust,ts,vue,react,electron,nodejs,docker&perline=8)](https://skillicons.dev)
